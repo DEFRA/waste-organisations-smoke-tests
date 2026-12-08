@@ -140,18 +140,11 @@ key), approved by one reviewer (the repository ruleset enforces this) and squash
 shippable. The pull request template ([.github/PULL_REQUEST_TEMPLATE.md](.github/PULL_REQUEST_TEMPLATE.md)) asks for
 a "How to test" section so QA or another developer can verify the change without reading the code.
 
-The rules every developer and AI coding tool follows are in [AGENTS.md](AGENTS.md), with the DEFRA software
-development standards adapted for this repo in [doc/rules](doc/rules/). Reusable procedures live in
-[.agents/skills](.agents/skills/) and work in Claude Code and Codex:
-
-- [spec-clarify](.agents/skills/spec-clarify/README.md): turn a Jira story into a spec in `specs/`, the first step
-  of every story; every spec has a Work breakdown, one pull request per slice
-- [slice-deliver](.agents/skills/slice-deliver/README.md): build one slice of a spec and take it to a pull request
-  that is ready for review
-- [pr-preflight](.agents/skills/pr-preflight/README.md): check your own pull request before asking for review
-- [pr-review](.agents/skills/pr-review/README.md): review a colleague's pull request against its story and these
-  rules
-- `commit`: commit with Conventional Commits messages
+The rules every developer and AI coding tool follows are in [AGENTS.md](AGENTS.md) and
+[doc/constraints.md](doc/constraints.md), the rules that exist only in this repo. The shared rules and the reusable
+procedures (`spec-clarify`, `slice-deliver`, `commit`, `pr-preflight`, `pr-review`) come from the
+[Manage Account AI toolkit](https://github.com/DEFRA/waste-manage-account-ai-toolkit), which works in Claude Code and
+Codex; its README says how to install it.
 
 ## Licence
 

@@ -11,11 +11,10 @@ coverage
 allure-report/
 allure-results/
 FAILED
+# Ralph loop working files (Manage Account AI toolkit)
 IMPLEMENTATION_PLAN.md
 PROGRESS.md
-.ralph/
-PROMPT_plan.md
-PROMPT_build.md
-PROMPT_review.md
+PROMPT_*.md
 ralph.yaml
+.ralph/
 .waste-organisations
