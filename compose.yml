@@ -7,7 +7,7 @@
 # The service being tested is started here using the latest build from
 # dockerhub. It has a .env config file in docker/config/
 # Services can reference each other by their container names.
-# e.g. http://waste-organisations:8080/
+# e.g. http://waste-organisations:8085/
 #
 # The Postgres schema is the Liquibase changelog in the waste-organisations
 # repository. Start the stack with `npm run stack:up`, which fetches the
@@ -70,17 +70,16 @@ services:
     env_file:
       - ./docker/config/defaults.env
       - ./docker/config/waste-organisations.env
-    environment:
-      - PORT=8080
     depends_on:
       mongodb:
         condition: service_healthy
       liquibase:
         condition: service_completed_successfully
     ports:
-      - 8080:8080
+      # The image listens on 8085; the host keeps 8080 for test:github.
+      - 8080:8085
     healthcheck:
-      test: ["CMD", "curl", "-f", "http://localhost:8080/health"]
+      test: ["CMD", "curl", "-f", "http://localhost:8085/health"]
       interval: 3s
       start_period: 5s
       retries: 10
