@@ -19,7 +19,8 @@ Size: <!-- N non-generated changed lines (added plus removed, without `package-l
      or tooling PR, replace this section with "No behaviour change: <reason>". -->
 
 **Environment:** <!-- The waste-organisations the suite was run against: a local instance and its base URL, the Compose stack (`npm run stack:up`), and/or the CDP environment -->
-**Preconditions:** <!-- The command, for example `SERVICE_BASE_URL=<url> npm test` or `npm run test:github`; any credential the check needs, named by its environment variable -->
+**Command:** <!-- For example `SERVICE_BASE_URL=<url> npm test`, or `npm run stack:up` then `npm run test:github` -->
+**Preconditions:** <!-- Any credential the check needs, named by its environment variable; data or configuration needed -->
 
 ### Steps
 
